@@ -1,0 +1,30 @@
+
+import Header from "@/components/Header";
+import Hero from "@/components/Hero";
+import Audience from "@/components/Audience";
+import Features from "@/components/Features";
+import Process from "@/components/Process";
+import AiAdvantage from "@/components/AiAdvantage";
+import Testimonials from "@/components/Testimonials";
+import CallToAction from "@/components/CallToAction";
+import Footer from "@/components/Footer";
+
+const Index = () => {
+  return (
+    <div className="min-h-screen flex flex-col">
+      <Header />
+      <main className="flex-1">
+        <Hero />
+        <Audience />
+        <Features />
+        <Process />
+        <AiAdvantage />
+        <Testimonials />
+        <CallToAction />
+      </main>
+      <Footer />
+    </div>
+  );
+};
+
+export default Index;
